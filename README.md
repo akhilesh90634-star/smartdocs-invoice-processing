@@ -278,6 +278,6 @@ Demo video: To be added.
  
 ## Live Application
 
-- **Frontend:** <YOUR_VERCEL_DEPLOYMENT_URL>
+- **Frontend:** https://smartdocs-invoice-processing-fronte.vercel.app/
 - **Backend:** https://smartdocs-invoice-processing.onrender.com
 - **GitHub Repository:** https://github.com/akhilesh90634-star/smartdocs-invoice-processing
